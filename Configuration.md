@@ -48,14 +48,13 @@ Configuration is set manually in JSON format (for now). The top level structure 
 {
   "tableId": "",
   "dbName": "",
-  "export": true,
   "incremental": true,
   "items": []
 }
 ```
  - `tableId` - matches table id from the **Table Input Mapping** section
  - `dbName` - name of the table created in BigQuery
- - `export` - `true` or `false`, turns off processing of the current table
+ - ~`export` - `true` or `false`, turns off processing of the current table~ deprecated
  - `incremental` - `true` or `false`, will overwrite or append to the table in BigQuery
  - `items` - Array of `datatype` objects, explained further
 
@@ -80,7 +79,6 @@ Configuration is set manually in JSON format (for now). The top level structure 
     "tables": [
         {
             "dbName": "table1",
-            "export": true,
             "tableId": "in.c-bucket.table1",
             "items": [
                 {
